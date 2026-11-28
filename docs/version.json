@@ -1,10 +1,10 @@
 {
-  "version": "3.65",
+  "version": "3.66",
   "date": "2026-11-27",
   "nouveautes": [
-    "📂 Dossiers d’urbanisme : lotissement, régularisation, revalorisation, aménagement, étude, avec les étapes de la procédure à cocher.",
-    "💰 Honoraires : paiements en espèces avec reçu numéroté, et lots reçus en nature (part du cabinet) suivis dans le registre.",
-    "🏠 Un accueil propre aux cabinets d’urbanisme.",
-    "🗺️ Registre des lots (3.64)."
+    "🗺️ Carte des lots : chaque lot à sa place (point ou bornes), de la couleur de son statut, sur un plan ou en vue satellite.",
+    "📍 Coordonnées GPS ou UTM (zones 29N et 30N) copiées de l’extrait topo, importées depuis Excel (colonnes X et Y), ou prises sur place avec le téléphone.",
+    "📄 Contrat de réservation, attestation d’attribution et convention d’honoraires remplis automatiquement, en PDF.",
+    "📂 Dossiers d’urbanisme et honoraires (3.65)."
   ]
 }
