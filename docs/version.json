@@ -1,8 +1,9 @@
 {
-  "version": "3.73",
+  "version": "3.74",
   "date": "2026-11-27",
   "nouveautes": [
-    "📷 Rapports pour le maître d’ouvrage et le client : jusqu’à 40 photos, en choisissant celles du jour, d’autres jours du chantier ou directement depuis le téléphone.",
-    "🗺️ Lots dus au cabinet sur la carte (3.72)."
+    "📄 Attestation reçue : le lot entre tout seul dans le registre comme « part du cabinet », avec la photo de l’attestation.",
+    "🔔 Relances : date de la prochaine relance, « ✅ Relance faite » en un geste, et chaque matin la liste des lotissements à relancer.",
+    "📷 Jusqu’à 40 photos dans les rapports (3.73)."
   ]
 }
