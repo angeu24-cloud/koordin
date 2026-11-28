@@ -1,8 +1,8 @@
 {
-  "version": "3.70",
+  "version": "3.71",
   "date": "2026-11-27",
   "nouveautes": [
-    "🛡️ La Console KOORDIN est de nouveau en tête du menu « Plus » pour le propriétaire de KOORDIN.",
-    "📜 Tableau de l’Ordre et vérification automatique des agréments (3.69)."
+    "🏢 Si vous importez votre répertoire des lots dus dans le registre des lots, KOORDIN le reconnaît et le range au bon endroit.",
+    "🛡️ Console en tête du menu pour le propriétaire de KOORDIN (3.70)."
   ]
 }
