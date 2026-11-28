@@ -1,9 +1,9 @@
 {
-  "version": "3.63",
+  "version": "3.64",
   "date": "2026-11-27",
   "nouveautes": [
-    "🗺️ Nouveau secteur : Urbanisme et lotissement. À l’inscription, chaque entreprise choisit son secteur et reçoit un menu adapté.",
-    "🔒 Urbanistes : numéro d’agrément obligatoire, vérifié par KOORDIN avant l’ouverture de l’espace.",
-    "➕ Menu du bouton + compact (3.62)."
+    "🗺️ Registre des lots (urbanisme) : chaque lot avec son îlot, sa superficie, son prix, son statut et son acquéreur, vus sur un plan en couleurs.",
+    "💵 Versements des acquéreurs avec reçu numéroté en PDF et reste à payer ; import et export Excel.",
+    "🔒 Secteurs d’activité et agrément des urbanistes (3.63)."
   ]
 }
