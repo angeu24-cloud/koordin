@@ -1,10 +1,8 @@
 {
-  "version": "3.67",
+  "version": "3.68",
   "date": "2026-11-27",
   "nouveautes": [
-    "🏢 Lots dus au cabinet : le répertoire des lots qui reviennent au cabinet pour chaque lotissement, avec le suivi des attestations et des relances.",
-    "📥 Import direct de votre répertoire Excel : KOORDIN compte les lots, remet le 0 des numéros et range chaque note de suivi (injoignable, attend la DTC…).",
-    "📞 Appel et 💬 WhatsApp de relance en un geste, avec l’historique de chaque relance.",
-    "🗺️ Carte des lots et contrats d’urbanisme (3.66)."
+    "♾️ Cabinets d’urbanisme : dossiers illimités, la formule se choisit selon le nombre d’utilisateurs.",
+    "🏢 Lots dus au cabinet : import du répertoire Excel et suivi des relances (3.67)."
   ]
 }
