@@ -1,9 +1,8 @@
 {
-  "version": "3.69",
+  "version": "3.70",
   "date": "2026-11-27",
   "nouveautes": [
-    "📜 Tableau de l’Ordre des Urbanistes dans KOORDIN : un agrément qui figure au tableau, au bon nom, ouvre l’espace du cabinet automatiquement.",
-    "🏛️ Accès « Vérificateur de l’Ordre » : une personne de l’Ordre vérifie elle-même les cas douteux, sans voir le reste.",
-    "♾️ Dossiers illimités pour l’urbanisme (3.68)."
+    "🛡️ La Console KOORDIN est de nouveau en tête du menu « Plus » pour le propriétaire de KOORDIN.",
+    "📜 Tableau de l’Ordre et vérification automatique des agréments (3.69)."
   ]
 }
