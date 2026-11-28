@@ -1,8 +1,8 @@
 {
-  "version": "3.72",
+  "version": "3.73",
   "date": "2026-11-27",
   "nouveautes": [
-    "🗺️ Lots dus au cabinet sur la carte : chaque lotissement placé d’après sa localité, un rond par ville (taille = nombre de lots dus, couleur = état des relances).",
-    "🏢 Import du répertoire au bon endroit (3.71)."
+    "📷 Rapports pour le maître d’ouvrage et le client : jusqu’à 40 photos, en choisissant celles du jour, d’autres jours du chantier ou directement depuis le téléphone.",
+    "🗺️ Lots dus au cabinet sur la carte (3.72)."
   ]
 }
