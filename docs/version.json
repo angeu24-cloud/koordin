@@ -1,8 +1,9 @@
 {
-  "version": "3.68",
+  "version": "3.69",
   "date": "2026-11-27",
   "nouveautes": [
-    "♾️ Cabinets d’urbanisme : dossiers illimités, la formule se choisit selon le nombre d’utilisateurs.",
-    "🏢 Lots dus au cabinet : import du répertoire Excel et suivi des relances (3.67)."
+    "📜 Tableau de l’Ordre des Urbanistes dans KOORDIN : un agrément qui figure au tableau, au bon nom, ouvre l’espace du cabinet automatiquement.",
+    "🏛️ Accès « Vérificateur de l’Ordre » : une personne de l’Ordre vérifie elle-même les cas douteux, sans voir le reste.",
+    "♾️ Dossiers illimités pour l’urbanisme (3.68)."
   ]
 }
