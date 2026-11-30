@@ -1,9 +1,9 @@
 {
-  "version": "3.75",
+  "version": "3.76",
   "date": "2026-11-27",
   "nouveautes": [
-    "💸 Remises d’argent entre caisses : celui qui reçoit confirme, et l’argent passe d’une caisse à l’autre.",
-    "🔄 Direction et Comptabilité : la même vue de toutes les remises (en attente, contestées, confirmées), par chantier.",
-    "📄 Attestations reçues et relances automatiques des lots dus (3.74)."
+    "🤝 Payer un prestataire depuis sa caisse : le paiement est défalqué de son contrat, avec signature et reçu WhatsApp.",
+    "🪪 Carte QR du prestataire et lien « Mon contrat » : il voit chaque paiement reçu et peut signaler une erreur.",
+    "💸 Remises d’argent entre caisses, confirmées par celui qui reçoit (3.75)."
   ]
 }
