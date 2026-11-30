@@ -1,9 +1,9 @@
 {
-  "version": "3.77",
+  "version": "3.78",
   "date": "2026-11-27",
   "nouveautes": [
-    "📤 Envoyer sa carte QR à chaque prestataire sur WhatsApp (en image), ou à tous d’un coup, un par un.",
-    "🪪 La carte apparaît aussi dans la page « Mon contrat » du prestataire : il la montre sur son téléphone.",
-    "🤝 Payer un prestataire depuis sa caisse, défalqué de son contrat (3.76)."
+    "📝 Chaque prestataire (et le vigile) remplit sa fiche depuis WhatsApp : informations, contrat ou salaire, déjà reçu, signature.",
+    "📥 Si ses chiffres sont les mêmes : confirmé tout seul. Sinon, la Direction compare et valide en un geste.",
+    "🛡️ Contrat « salaire mensuel » : ce qui est dû augmente chaque mois."
   ]
 }
