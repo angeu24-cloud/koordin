@@ -1,9 +1,9 @@
 {
-  "version": "3.76",
+  "version": "3.77",
   "date": "2026-11-27",
   "nouveautes": [
-    "🤝 Payer un prestataire depuis sa caisse : le paiement est défalqué de son contrat, avec signature et reçu WhatsApp.",
-    "🪪 Carte QR du prestataire et lien « Mon contrat » : il voit chaque paiement reçu et peut signaler une erreur.",
-    "💸 Remises d’argent entre caisses, confirmées par celui qui reçoit (3.75)."
+    "📤 Envoyer sa carte QR à chaque prestataire sur WhatsApp (en image), ou à tous d’un coup, un par un.",
+    "🪪 La carte apparaît aussi dans la page « Mon contrat » du prestataire : il la montre sur son téléphone.",
+    "🤝 Payer un prestataire depuis sa caisse, défalqué de son contrat (3.76)."
   ]
 }
