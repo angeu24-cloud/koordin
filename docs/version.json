@@ -1,9 +1,9 @@
 {
-  "version": "3.78",
+  "version": "3.79",
   "date": "2026-11-27",
   "nouveautes": [
-    "📝 Chaque prestataire (et le vigile) remplit sa fiche depuis WhatsApp : informations, contrat ou salaire, déjà reçu, signature.",
-    "📥 Si ses chiffres sont les mêmes : confirmé tout seul. Sinon, la Direction compare et valide en un geste.",
-    "🛡️ Contrat « salaire mensuel » : ce qui est dû augmente chaque mois."
+    "📒 Journal comptable central : toutes les entrées et sorties (clients, factures, caisses, prestataires, salaires, journaliers) par semaine, mois, trimestre ou année.",
+    "📊 Export Excel pour le comptable : synthèse par rubrique et par chantier, journal détaillé, mouvements internes.",
+    "✅ Le prestataire confirme « Bien reçu » : la Comptabilité et la Direction sont prévenues."
   ]
 }
