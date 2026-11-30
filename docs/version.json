@@ -1,9 +1,9 @@
 {
-  "version": "3.79",
+  "version": "3.80",
   "date": "2026-11-27",
   "nouveautes": [
-    "📒 Journal comptable central : toutes les entrées et sorties (clients, factures, caisses, prestataires, salaires, journaliers) par semaine, mois, trimestre ou année.",
-    "📊 Export Excel pour le comptable : synthèse par rubrique et par chantier, journal détaillé, mouvements internes.",
-    "✅ Le prestataire confirme « Bien reçu » : la Comptabilité et la Direction sont prévenues."
+    "🏷️ Lots à vendre : catalogue, fiche image (photo ou plan du lot, prix, superficie, QR de position) à partager sur WhatsApp.",
+    "🤝 Vendre un lot comptant ou en plusieurs fois : échéancier calculé tout seul, reçu de l’apport.",
+    "🗓️ Échéancier des acquéreurs : retards en rouge, relance WhatsApp en un geste, rappel chaque matin."
   ]
 }
