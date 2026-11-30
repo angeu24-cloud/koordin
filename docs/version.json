@@ -1,9 +1,9 @@
 {
-  "version": "3.74",
+  "version": "3.75",
   "date": "2026-11-27",
   "nouveautes": [
-    "📄 Attestation reçue : le lot entre tout seul dans le registre comme « part du cabinet », avec la photo de l’attestation.",
-    "🔔 Relances : date de la prochaine relance, « ✅ Relance faite » en un geste, et chaque matin la liste des lotissements à relancer.",
-    "📷 Jusqu’à 40 photos dans les rapports (3.73)."
+    "💸 Remises d’argent entre caisses : celui qui reçoit confirme, et l’argent passe d’une caisse à l’autre.",
+    "🔄 Direction et Comptabilité : la même vue de toutes les remises (en attente, contestées, confirmées), par chantier.",
+    "📄 Attestations reçues et relances automatiques des lots dus (3.74)."
   ]
 }
