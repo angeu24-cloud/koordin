@@ -1,7 +1,7 @@
 // KOORDIN — service worker : l'application s'ouvre même avec un réseau faible.
 // Les fichiers de l'application sont mis en cache ; les données viennent toujours de Supabase.
-const CACHE = 'koordin-v383';
-const FICHIERS = ['./', 'index.html', 'styles.min.css?v=383', 'app.min.js?v=383', 'config.js?v=383', 'vendor/supabase.js', 'icon.svg', 'icon-192.png', 'badge-96.png', 'manifest.webmanifest', 'version.json'];
+const CACHE = 'koordin-v384';
+const FICHIERS = ['./', 'index.html', 'styles.min.css?v=384', 'app.min.js?v=384', 'config.js?v=384', 'vendor/supabase.js', 'icon.svg', 'icon-192.png', 'badge-96.png', 'manifest.webmanifest', 'version.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
@@ -65,19 +65,28 @@ self.addEventListener('fetch', (e) => {
 self.addEventListener('push', (e) => {
   let d = {};
   try { d = e.data ? e.data.json() : {}; } catch { d = { corps: e.data && e.data.text() }; }
+  const appel = /^#\/appel\//.test(d.lien || '');
   e.waitUntil((async () => {
+    // Fin de la sonnerie : on retire la notification d'appel (et on dit « manqué » s'il le faut)
+    if (d.type === 'annuler' || d.type === 'manque') {
+      (await self.registration.getNotifications({ tag: 'appel' })).forEach((n) => n.close());
+      if (d.type === 'manque') await self.registration.showNotification(d.titre || '📞 Appel manqué', { body: d.corps || '', icon: 'icon-192.png', badge: 'badge-96.png', tag: 'appel-manque', data: { lien: '#/appels' }, lang: 'fr' });
+      return;
+    }
     const fenetres = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-    // KOORDIN est ouvert et visible : l'application affiche déjà l'alerte (ou fait sonner l'appel)
-    if (fenetres.some((c) => c.visibilityState === 'visible')) return;
+    // KOORDIN est ouvert et visible : l'application fait sonner elle-même
+    const visibles = fenetres.filter((c) => c.visibilityState === 'visible');
+    if (visibles.length) { if (appel) visibles.forEach((c) => c.postMessage({ type: 'koordin-appel', lien: d.lien })); return; }
     await self.registration.showNotification(d.titre || 'KOORDIN', {
       body: d.corps || '',
       icon: 'icon-192.png',
       badge: 'badge-96.png',
-      tag: d.tag || undefined,
-      renotify: !!d.tag,
-      requireInteraction: !!d.urgent,
-      vibrate: d.urgent ? [400, 200, 400, 200, 800] : [120, 60, 120],
-      data: { lien: d.lien || '#/dashboard' },
+      tag: appel ? 'appel' : d.tag || undefined,
+      renotify: appel || !!d.tag,
+      requireInteraction: appel || !!d.urgent,
+      vibrate: appel ? [1000, 500, 1000, 500, 1000, 500, 1000] : d.urgent ? [400, 200, 400, 200, 800] : [120, 60, 120],
+      actions: appel ? [{ action: 'repondre', title: '📞 Répondre' }, { action: 'refuser', title: '✕ Refuser' }] : [],
+      data: { lien: d.lien || '#/dashboard', appel },
       lang: 'fr',
     });
   })());
@@ -85,7 +94,8 @@ self.addEventListener('push', (e) => {
 
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
-  const lien = (e.notification.data && e.notification.data.lien) || '#/dashboard';
+  const data = e.notification.data || {};
+  const lien = data.appel && e.action === 'refuser' ? `${data.lien}~non` : data.lien || '#/dashboard';
   e.waitUntil((async () => {
     const fenetres = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
     const ouverte = fenetres.find((c) => c.url.startsWith(self.registration.scope));

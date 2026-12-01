@@ -1,9 +1,9 @@
 {
-  "version": "3.83",
+  "version": "3.84",
   "date": "2026-11-27",
   "nouveautes": [
-    "🗺️ Carte des lots interactive : légende cliquable, couleurs « Paiements » (retards en rouge), recherche d’un lot.",
-    "📍 « Ma position » : sur le terrain, la carte dit sur quel lot vous êtes. 📏 Mesurer une distance ou une surface.",
-    "⛶ Plein écran, et fiche du lot avec Vendre, Fiche à partager et Itinéraire."
+    "📞 Les appels sonnent sur les téléphones, même quand KOORDIN est fermé : la sonnerie se répète jusqu’à la réponse.",
+    "✅ « Répondre » ou « Refuser » directement depuis la notification, puis « Appel manqué » si personne ne répond.",
+    "🔔 La page Appels indique si la sonnerie est activée sur ce téléphone."
   ]
 }
