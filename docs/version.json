@@ -1,9 +1,9 @@
 {
-  "version": "3.82",
+  "version": "3.83",
   "date": "2026-11-27",
   "nouveautes": [
-    "🗂️ « Personnel » s’appelle désormais « Ressources humaines » (RH dans la barre du bas).",
-    "🗂️ Ressources humaines : demandes de permission (avec justificatif), accordées ou refusées par la Direction.",
-    "📨 Demandes d’explication : délai, accusé de lecture, réponse écrite et signée, décision, PDF."
+    "🗺️ Carte des lots interactive : légende cliquable, couleurs « Paiements » (retards en rouge), recherche d’un lot.",
+    "📍 « Ma position » : sur le terrain, la carte dit sur quel lot vous êtes. 📏 Mesurer une distance ou une surface.",
+    "⛶ Plein écran, et fiche du lot avec Vendre, Fiche à partager et Itinéraire."
   ]
 }
