@@ -1,9 +1,9 @@
 {
-  "version": "3.81",
+  "version": "3.82",
   "date": "2026-11-27",
   "nouveautes": [
-    "🗂️ Personnel : demandes de permission (avec justificatif), accordées ou refusées par la Direction.",
-    "📨 Demandes d’explication : délai, accusé de lecture, réponse écrite et signée, décision, PDF.",
-    "📄 Documents (attestation de travail en PDF) et 📌 notes de service avec « J’ai lu »."
+    "🗂️ « Personnel » s’appelle désormais « Ressources humaines » (RH dans la barre du bas).",
+    "🗂️ Ressources humaines : demandes de permission (avec justificatif), accordées ou refusées par la Direction.",
+    "📨 Demandes d’explication : délai, accusé de lecture, réponse écrite et signée, décision, PDF."
   ]
 }
