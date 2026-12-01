@@ -1,9 +1,9 @@
 {
-  "version": "3.80",
+  "version": "3.81",
   "date": "2026-11-27",
   "nouveautes": [
-    "🏷️ Lots à vendre : catalogue, fiche image (photo ou plan du lot, prix, superficie, QR de position) à partager sur WhatsApp.",
-    "🤝 Vendre un lot comptant ou en plusieurs fois : échéancier calculé tout seul, reçu de l’apport.",
-    "🗓️ Échéancier des acquéreurs : retards en rouge, relance WhatsApp en un geste, rappel chaque matin."
+    "🗂️ Personnel : demandes de permission (avec justificatif), accordées ou refusées par la Direction.",
+    "📨 Demandes d’explication : délai, accusé de lecture, réponse écrite et signée, décision, PDF.",
+    "📄 Documents (attestation de travail en PDF) et 📌 notes de service avec « J’ai lu »."
   ]
 }
