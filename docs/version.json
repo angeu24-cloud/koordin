@@ -1,9 +1,9 @@
 {
-  "version": "3.84",
+  "version": "3.85",
   "date": "2026-11-27",
   "nouveautes": [
-    "📞 Les appels sonnent sur les téléphones, même quand KOORDIN est fermé : la sonnerie se répète jusqu’à la réponse.",
-    "✅ « Répondre » ou « Refuser » directement depuis la notification, puis « Appel manqué » si personne ne répond.",
-    "🔔 La page Appels indique si la sonnerie est activée sur ce téléphone."
+    "💰 L’argent remis par la Direction ou la Comptabilité entre tout de suite dans la caisse : l’employé accuse réception (« 👍 Bien reçu »).",
+    "⚠️ « Pas reçu ? » alerte aussitôt la Direction, qui peut annuler. Entre collègues, la confirmation reste obligatoire.",
+    "📞 Les appels sonnent sur les téléphones (3.84)."
   ]
 }
