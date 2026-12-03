@@ -1,9 +1,9 @@
 {
-  "version": "3.85",
+  "version": "3.86",
   "date": "2026-11-27",
   "nouveautes": [
-    "💰 L’argent remis par la Direction ou la Comptabilité entre tout de suite dans la caisse : l’employé accuse réception (« 👍 Bien reçu »).",
-    "⚠️ « Pas reçu ? » alerte aussitôt la Direction, qui peut annuler. Entre collègues, la confirmation reste obligatoire.",
-    "📞 Les appels sonnent sur les téléphones (3.84)."
+    "📑 Contrats adaptés à la prestation : travaux, tâcheron, gardiennage, location d’engin, transport, fourniture, études, autres services.",
+    "✍️ Chaque type a ses champs (agents et horaires, engin et carburant, trajet, délai de livraison, livrables…) et ses propres articles.",
+    "💰 Remises de la Direction : ajoutées tout de suite, avec accusé de réception (3.85)."
   ]
 }
