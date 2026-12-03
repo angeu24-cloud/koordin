@@ -1,9 +1,9 @@
 {
-  "version": "3.86",
+  "version": "3.87",
   "date": "2026-11-27",
   "nouveautes": [
-    "📑 Contrats adaptés à la prestation : travaux, tâcheron, gardiennage, location d’engin, transport, fourniture, études, autres services.",
-    "✍️ Chaque type a ses champs (agents et horaires, engin et carburant, trajet, délai de livraison, livrables…) et ses propres articles.",
-    "💰 Remises de la Direction : ajoutées tout de suite, avec accusé de réception (3.85)."
+    "🛠️ Contrat adapté au métier : plombier, électricien, carreleur, peintre, menuisier, étancheur, climatisation, maçon, ferrailleur, topographe, architecte, bureau d’études…",
+    "📋 Travaux habituels, prescriptions techniques (règles de l’art) et essais de réception propres à chaque métier, remplis tout seuls.",
+    "📑 Contrats selon le type de prestation (3.86)."
   ]
 }
