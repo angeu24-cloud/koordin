@@ -1,9 +1,9 @@
 {
-  "version": "3.87",
+  "version": "3.88",
   "date": "2026-11-27",
   "nouveautes": [
-    "🛠️ Contrat adapté au métier : plombier, électricien, carreleur, peintre, menuisier, étancheur, climatisation, maçon, ferrailleur, topographe, architecte, bureau d’études…",
-    "📋 Travaux habituels, prescriptions techniques (règles de l’art) et essais de réception propres à chaque métier, remplis tout seuls.",
+    "📷 La galerie photos du chantier a son propre onglet « Photos » (elle était rangée dans Documents).",
+    "🛠️ Contrat adapté au métier du prestataire (3.87).",
     "📑 Contrats selon le type de prestation (3.86)."
   ]
 }
