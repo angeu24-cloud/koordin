@@ -1,7 +1,8 @@
 {
-  "version": "3.88",
-  "date": "2026-11-27",
+  "version": "3.89",
+  "date": "2026-12-06",
   "nouveautes": [
+    "🛡️ Console KOORDIN : suivi des entreprises connectées (🟢 en ligne, actives aujourd’hui, abonnement, total payé, fiche détaillée, export Excel).",
     "📷 La galerie photos du chantier a son propre onglet « Photos » (elle était rangée dans Documents).",
     "🛠️ Contrat adapté au métier du prestataire (3.87).",
     "📑 Contrats selon le type de prestation (3.86)."
