@@ -1,7 +1,8 @@
 {
-  "version": "3.89",
-  "date": "2026-12-06",
+  "version": "3.90",
+  "date": "2026-12-07",
   "nouveautes": [
+    "🧾 Factures clients numérotées (depuis un devis, un acompte, une situation ou libre), en PDF avec montant en lettres et mentions légales ; reçu de paiement pour chaque encaissement ; suivi payée / en retard avec relance WhatsApp.",
     "🛡️ Console KOORDIN : suivi des entreprises connectées (🟢 en ligne, actives aujourd’hui, abonnement, total payé, fiche détaillée, export Excel).",
     "📷 La galerie photos du chantier a son propre onglet « Photos » (elle était rangée dans Documents).",
     "🛠️ Contrat adapté au métier du prestataire (3.87).",
