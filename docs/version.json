@@ -1,10 +1,10 @@
 {
-  "version": "3.91",
+  "version": "3.92",
   "date": "2026-12-11",
   "nouveautes": [
+    "📦 Stock plus clair : pour chaque matériel, le calcul détaillé chantier par chantier (reçu − utilisé ± transferts = reste). L’ancien stock « sans chantier » est expliqué et peut être affecté à un chantier ou retiré ; 🧮 Inventaire pour corriger un stock après comptage.",
     "🚦 Aucun coulage sans contrôle accepté : chaque coulage est rattaché à un contrôle « Bon à couler » (ferraillage, coffrage, plancher). Refus et réserves alertent le chef de projet, la Direction et les techniciens du chantier ; relance chaque matin.",
     "📋 Fiches de contrôle vierges à imprimer ou à envoyer sur WhatsApp aux équipes du terrain.",
-    "🧾 Factures clients numérotées et reçus de paiement (3.90).",
-    "🛡️ Console KOORDIN : suivi des entreprises connectées (3.89)."
+    "🧾 Factures clients numérotées et reçus de paiement (3.90)."
   ]
 }
