@@ -1,10 +1,10 @@
 {
-  "version": "3.94",
+  "version": "3.95",
   "date": "2026-12-22",
   "nouveautes": [
+    "👤 Espace client du maître d’ouvrage : avancement, photos, contrôles qualité signés, devis à accepter et signer en ligne, factures et reste à payer, messages à l’entreprise. Les montants ne sont montrés que si vous l’activez.",
     "📈 Rapport de valeur (Direction) : chaque mois, ce que KOORDIN a protégé et fait gagner — dépenses sans preuve bloquées, coulages bloqués avant contrôle, pertes de stock repérées, alertes, temps gagné. En PDF ou sur WhatsApp ; résumé envoyé le 1er du mois.",
     "📎 Caisse : une dépense n’est acceptée qu’avec une preuve (photo du reçu…). Après un refus, la personne apporte ses preuves (photos et explication) et la dépense repart « à vérifier » ; la Direction et la Comptabilité sont prévenues.",
-    "📦 Stock plus clair : pour chaque matériel, le calcul détaillé chantier par chantier (reçu − utilisé ± transferts = reste). L’ancien stock « sans chantier » est expliqué et peut être affecté à un chantier ou retiré ; 🧮 Inventaire pour corriger un stock après comptage.",
-    "🚦 Aucun coulage sans contrôle accepté : chaque coulage est rattaché à un contrôle « Bon à couler » (ferraillage, coffrage, plancher). Refus et réserves alertent le chef de projet, la Direction et les techniciens du chantier ; relance chaque matin."
+    "📦 Stock plus clair : pour chaque matériel, le calcul détaillé chantier par chantier (reçu − utilisé ± transferts = reste). L’ancien stock « sans chantier » est expliqué et peut être affecté à un chantier ou retiré ; 🧮 Inventaire pour corriger un stock après comptage."
   ]
 }
