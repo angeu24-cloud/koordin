@@ -1,10 +1,10 @@
 {
-  "version": "3.93",
-  "date": "2026-12-16",
+  "version": "3.94",
+  "date": "2026-12-22",
   "nouveautes": [
+    "📈 Rapport de valeur (Direction) : chaque mois, ce que KOORDIN a protégé et fait gagner — dépenses sans preuve bloquées, coulages bloqués avant contrôle, pertes de stock repérées, alertes, temps gagné. En PDF ou sur WhatsApp ; résumé envoyé le 1er du mois.",
     "📎 Caisse : une dépense n’est acceptée qu’avec une preuve (photo du reçu…). Après un refus, la personne apporte ses preuves (photos et explication) et la dépense repart « à vérifier » ; la Direction et la Comptabilité sont prévenues.",
     "📦 Stock plus clair : pour chaque matériel, le calcul détaillé chantier par chantier (reçu − utilisé ± transferts = reste). L’ancien stock « sans chantier » est expliqué et peut être affecté à un chantier ou retiré ; 🧮 Inventaire pour corriger un stock après comptage.",
-    "🚦 Aucun coulage sans contrôle accepté : chaque coulage est rattaché à un contrôle « Bon à couler » (ferraillage, coffrage, plancher). Refus et réserves alertent le chef de projet, la Direction et les techniciens du chantier ; relance chaque matin.",
-    "📋 Fiches de contrôle vierges à imprimer ou à envoyer sur WhatsApp aux équipes du terrain."
+    "🚦 Aucun coulage sans contrôle accepté : chaque coulage est rattaché à un contrôle « Bon à couler » (ferraillage, coffrage, plancher). Refus et réserves alertent le chef de projet, la Direction et les techniciens du chantier ; relance chaque matin."
   ]
 }
